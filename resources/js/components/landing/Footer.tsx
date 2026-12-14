@@ -294,6 +294,26 @@ export default function Footer() {
                         </Link>
                     </p>
                 </div>
+                <p className="pb-[clamp(1rem,2vw,2rem)] text-center font-['Nunito'] text-[13px] leading-[1.6] text-[#d9d9d9]">
+                    Built by Swiftmynd Technologies Ltd ·{' '}
+                    <a
+                        href="https://play.google.com/store/apps/developer?id=Deepmynd+Technologies+Ltd"
+                        target="_blank"
+                        rel="noopener"
+                        className="underline"
+                    >
+                        Apps
+                    </a>{' '}
+                    ·{' '}
+                    <a
+                        href="https://wa.me/2347011401387"
+                        target="_blank"
+                        rel="noopener"
+                        className="underline"
+                    >
+                        Hire me
+                    </a>
+                </p>
             </div>
         </footer>
     );
