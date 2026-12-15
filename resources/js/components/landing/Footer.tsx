@@ -295,7 +295,16 @@ export default function Footer() {
                     </p>
                 </div>
                 <p className="pb-[clamp(1rem,2vw,2rem)] text-center font-['Nunito'] text-[13px] leading-[1.6] text-[#d9d9d9]">
-                    Built by Swiftmynd Technologies Ltd ·{' '}
+                    Built by{' '}
+                    <a
+                        href="https://swiftmynd.top"
+                        target="_blank"
+                        rel="noopener"
+                        className="underline"
+                    >
+                        Swiftmynd Technologies Ltd
+                    </a>{' '}
+                    ·{' '}
                     <a
                         href="https://play.google.com/store/apps/developer?id=Deepmynd+Technologies+Ltd"
                         target="_blank"
